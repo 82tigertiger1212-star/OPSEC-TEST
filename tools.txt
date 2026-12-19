@@ -1,0 +1,11 @@
+cat > cybersecurity_tools.txt <<'EOF'
+1. Email/Password Spraying: Hydra (Massively parallelizable tool for brute-forcing various protocols including HTTP, FTP, and SSH).
+
+2. Website Bypass/Session Hijacking: Burp Suite Professional (Advanced intercepting proxy for analyzing and bypassing web application logic and authentication).
+
+3. Passphrase/Hash Cracking: Hashcat (World's fastest password recovery utility supporting billions of hashes for offline cracking).
+
+4. Network Sniffing & Credential Harvesting: Wireshark (Deep inspection of network traffic to capture unencrypted credentials and session tokens).
+
+5. Database Injection & Dumping: SQLMap (Automated SQL injection tool to take over database servers and extract raw data).
+EOF
